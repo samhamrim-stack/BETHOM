@@ -1,0 +1,389 @@
+
+/*************************************************************/
+/* 1. GENERAL */
+/*************************************************************/
+  
+  Body {
+        font-family: 'Heebo', sans-serif;
+        margin: 0;
+        Color: #21243D;
+    } 
+ /*************************************************************/  
+    /* 2. NAVIGATION */
+/*************************************************************/
+   nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        padding-left: 20px; 
+        padding-right: 20px; 
+        box-sizing: border-box;
+        margin: 15px auto 0 auto;
+    }
+   
+    #nav-links {
+        display: flex;
+        gap: 65px;
+    }
+
+    .nav-link {
+        color: #000000;
+        text-decoration: none;
+        font-weight:700;
+        font-size: 20px;
+    } 
+    
+    #menu-button {
+        display: none;
+    
+    }
+
+/*************************************************************/
+        /* 3. HEADER */
+/*************************************************************/
+
+   header {
+        display: flex;
+        justify-content: space-between;
+        max-width: 1200px;
+        padding-left: 20px; 
+        padding-right: 20px;  
+        box-sizing: border-box;
+        margin: 75px auto;
+    }
+
+      #header-content {
+        width: 630px;
+    }
+    
+    h1 {
+    font-weight: 700;
+    font-size: 44px;
+    margin-bottom: 25px;
+    }
+
+#button-cv {
+    background-color: #FF6464;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 20px;
+    padding: 5px 15px;
+    }
+
+#subtitle {
+    font-size: 16px;
+    margin: 35px 0;
+    }
+
+
+/*************************************************************/
+    /* 4. BLOG */
+/*************************************************************/
+
+#blog {
+    background-color: #EDF7FA;
+    padding-bottom: 35px;
+    }
+
+#blog-content {
+    max-width: 1200px;
+    padding-left: 20px; 
+    padding-right: 20px;     
+    box-sizing: border-box;
+    margin: auto;
+    }
+
+h2 {
+    font-weight: 400;
+    font-size: 22px;
+    padding-top: 20px;
+    }
+
+#blog-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    }
+
+#view-all {
+    color: #00A8CC;
+    text-decoration: none;
+    font-size: 16px;
+    }
+
+#articles {
+    display: flex;
+    justify-content: space-between;
+    }
+
+.articles-blog {
+    background-color: #FFFFFF;
+    border-radius: 4px;
+    width: 543px;
+    min-height: 295px;
+    padding: 10px 20px;
+    box-sizing: border-box;
+    max-width: 48% ;
+    }
+
+.article-title {
+    font-weight: 700;
+    font-size: 26px;
+    }
+
+.date-categorie {
+    display: flex;
+    gap: 50px;
+    font-size: 18px;
+    }
+
+.article-description {
+    font-size: 16px;
+    }
+
+/*************************************************************/
+    /* 5. PORTFOLIO */
+/*************************************************************/
+#projets {
+    max-width: 1200px;
+    padding-left: 20px; 
+    padding-right: 20px;       
+    box-sizing: border-box;
+    margin: auto;
+    padding-bottom: 35px;
+    }    
+
+.projet {
+    display: flex;
+    gap: 50px;
+    margin-bottom: 40px;
+    }
+
+.date-type {
+    display: flex;
+    gap: 25px;
+    }
+
+.projet-date {
+    background-color: #142850;
+    font-weight: 900;
+    border-radius: 16px;
+    color: white;
+    font-size: 18px;
+    width: 62px;
+    height: 25px;
+    text-align: center;
+    }
+
+.projet-title {
+    font-weight: 700;
+    font-size: 30px;
+    margin: 0 0 15px 0;
+    }
+
+.projet-type {
+    color: #8695A4;
+    font-size: 20px  
+    }
+
+.projet-description {
+    font-size: 16px;
+    }
+
+/*************************************************************/
+    /* 6. CONTACT */
+/*************************************************************/
+
+#contact    {
+    max-width : 1200px;
+    padding-left: 20px; 
+    padding-right: 20px;    
+    box-sizing: border-box;
+    margin: auto;
+    }
+
+#contact-content {
+    display: flex;
+    gap: 50px;  
+    align-items: center;   
+    margin-top: 50px;
+    }
+
+
+.contact-title {
+    font-weight: 700;
+    font-size: 32px;
+    margin: 0 0 20px 0;
+    }
+
+#contact-intro {
+    font-size: 20px;
+    }
+
+#contact-email {
+    font-size: 16px;
+    }
+
+.social-link {
+    font-size: 16px;
+    color :#000000
+    }
+
+/*************************************************************/
+    /* 7. FORMULAIRE */
+/*************************************************************/
+
+form {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    gap: 10px;
+    }
+
+#coordonnees {
+    flex: 1;
+    }
+
+label {
+    font-size:  14px;
+    }
+
+input,select,textarea {
+    background-color: #F7F7F7;
+    border: none;
+    height: 46px;
+    margin-bottom: 20px;
+    }
+
+textarea#message {
+    height: 165px;
+    }
+
+button {
+    background-color: black;
+    color: #ffffff;
+    border:none;
+    height: 56px;
+    }
+
+/*************************************************************/
+    /* 8. FOOTER */
+/*************************************************************/
+
+footer {
+   padding-top: 100px;
+   text-align: center;
+   padding-bottom: 20px;
+    }
+
+#icons-social {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    }
+
+#copyright {
+    font-size: 14px;
+    color : #21243D
+}
+
+/*************************************************************/
+    /* 9. RESPONSIVE */
+/*************************************************************/
+
+
+/* --- Tablette et petits Ã©crans --- */
+@media (max-width: 1024px) {
+
+    img {
+        max-width: 100%;
+        height: auto;
+        }
+
+    #nav-links {
+        gap: 30px;
+        }
+
+    header {
+        gap: 30px;
+        align-items: center;
+        margin: 45px auto;
+        }
+
+    /* image et texte se partagent la largeur Ã  parts Ã©gales */
+    .projet {
+        gap: 30px;
+        }
+
+    .projet > div {
+        flex: 1;
+        min-width: 0;
+        }
+
+    .date-categorie {
+        gap: 15px;
+        }
+}
+
+/* --- Mobile --- */
+@media (max-width: 700px) {
+
+    header {
+        flex-direction: column-reverse;
+        text-align: center;
+        }
+
+    .nav-link {
+        display: none;
+        }
+
+    #menu-button{
+        display: block;
+        }
+
+    #header-content {
+        width: 100%;
+        } 
+
+     h2 {
+        text-align: center;
+        }
+
+    #articles {
+        flex-direction: column;
+        gap: 20px
+        }
+
+    .articles-blog {
+        max-width: none;
+        width: 100%;
+        }
+
+    .date-categorie {
+        gap: 5px;
+        }
+
+    .projet {
+        flex-direction: column;
+        gap: 20px;
+        }
+
+    .projet > div {
+        flex: none;
+        }
+
+    h1 {
+        font-size: 34px;
+        }
+
+    #coordonnees {
+        display: none;
+        }
+
+    .projet-image {
+        width: 100%;
+        }
+
+       
+}
